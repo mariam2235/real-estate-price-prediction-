@@ -1,0 +1,66 @@
+{
+  "price": {
+    "count": 2324,
+    "mean": 185874,
+    "std": 78971,
+    "min": 35000,
+    "25%": 133000,
+    "50%": 166000,
+    "75%": 219992,
+    "max": 625000
+  },
+  "price_skew_raw": 1.57,
+  "price_skew_log": 0.23,
+  "neighborhoods": 28,
+  "neighborhoods_under_10_sales": [
+    "Blueste",
+    "Landmrk",
+    "Greens",
+    "GrnHill"
+  ],
+  "bldg_type_counts": {
+    "1Fam": 1942,
+    "TwnhsE": 193,
+    "Twnhs": 81,
+    "Duplex": 64,
+    "2fmCon": 44
+  },
+  "top_correlations": {
+    "overall_qual": 0.836,
+    "gr_liv_area": 0.745,
+    "garage_cars": 0.696,
+    "garage_area": 0.681,
+    "total_bsmt_sf": 0.668,
+    "first_flr_sf": 0.644,
+    "year_built": 0.612,
+    "full_bath": 0.601
+  },
+  "missing_raw_pct": {
+    "pool_qc": 99.6,
+    "misc_feature": 96.4,
+    "alley": 93.2,
+    "fence": 80.5,
+    "mas_vnr_type": 60.6,
+    "fireplace_qu": 48.5,
+    "lot_frontage": 16.7,
+    "garage_qual": 5.4,
+    "garage_cond": 5.4,
+    "garage_yr_blt": 5.4
+  },
+  "sales_per_year": {
+    "2006": 545,
+    "2007": 639,
+    "2008": 555,
+    "2009": 585,
+    "2010": 314
+  },
+  "price_outliers_iqr": 32,
+  "duplicate_rows": 0,
+  "scope": {
+    "raw_rows": 2930,
+    "removed_non_residential_zoning": 29,
+    "removed_non_market_sales": 259,
+    "removed_living_area_over_4000": 4,
+    "rows_in_scope": 2638
+  }
+}

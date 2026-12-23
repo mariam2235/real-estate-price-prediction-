@@ -1,0 +1,231 @@
+{
+  "window": "all logged traffic",
+  "model_version": "v1",
+  "n_predictions": 514,
+  "latency_ms": {
+    "p50": 9.208206000039354,
+    "p95": 12.010713000063332
+  },
+  "warning_rate": 0.16731517509727625,
+  "alerts": [
+    "Input drift: year_remod_add PSI 0.75 > 0.25",
+    "Input drift: year_built PSI 0.55 > 0.25"
+  ],
+  "prediction_psi": 0.14521159296134248,
+  "prediction_mean": {
+    "live": 215304.8713825389,
+    "training_oof_median": 166960.5625
+  },
+  "figure_rolling_mae": "figures/21_rolling_mae.png",
+  "performance": {
+    "mae": 14168.76684414809,
+    "rmse": 21206.658292520395,
+    "median_ae": 10389.3125,
+    "mape_pct": 8.085260834400819,
+    "within_10pct": 73.88535031847134,
+    "r2": 0.9179651521438396,
+    "bias": -1525.0778015525477,
+    "n": 314,
+    "reference_test_mae": 14168.76684414809,
+    "mae_change_pct": 0.0,
+    "flagged_wrong": 0,
+    "flag_rate": 0.0
+  },
+  "figure_drift": "figures/20_input_drift_psi.png",
+  "retraining_recommended": true,
+  "drift_table": [
+    {
+      "feature": "year_remod_add",
+      "type": "numeric",
+      "psi": 0.7537,
+      "train_mean": 1985.5516,
+      "live_mean": 1994.5486,
+      "missing_rate": 0.0,
+      "status": "ALERT"
+    },
+    {
+      "feature": "year_built",
+      "type": "numeric",
+      "psi": 0.5533,
+      "train_mean": 1973.1829,
+      "live_mean": 1986.3502,
+      "missing_rate": 0.0,
+      "status": "ALERT"
+    },
+    {
+      "feature": "neighborhood",
+      "type": "categorical",
+      "psi": 0.2133,
+      "train_mean": NaN,
+      "live_mean": NaN,
+      "missing_rate": 0.0,
+      "status": "watch"
+    },
+    {
+      "feature": "gr_liv_area",
+      "type": "numeric",
+      "psi": 0.1675,
+      "train_mean": 1506.9927,
+      "live_mean": 1728.4786,
+      "missing_rate": 0.0,
+      "status": "watch"
+    },
+    {
+      "feature": "overall_qual",
+      "type": "numeric",
+      "psi": 0.108,
+      "train_mean": 6.1902,
+      "live_mean": 6.6556,
+      "missing_rate": 0.0,
+      "status": "watch"
+    },
+    {
+      "feature": "house_style",
+      "type": "categorical",
+      "psi": 0.0666,
+      "train_mean": NaN,
+      "live_mean": NaN,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "kitchen_qual",
+      "type": "categorical",
+      "psi": 0.0378,
+      "train_mean": NaN,
+      "live_mean": NaN,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "totrms_abvgrd",
+      "type": "numeric",
+      "psi": 0.0347,
+      "train_mean": 6.4484,
+      "live_mean": 6.4825,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "lot_area",
+      "type": "numeric",
+      "psi": 0.0255,
+      "train_mean": 10128.778,
+      "live_mean": 9837.7607,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "total_bsmt_sf",
+      "type": "numeric",
+      "psi": 0.0222,
+      "train_mean": 1057.8133,
+      "live_mean": 1105.0195,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "garage_cars",
+      "type": "numeric",
+      "psi": 0.0212,
+      "train_mean": 1.8128,
+      "live_mean": 1.8346,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "half_bath",
+      "type": "numeric",
+      "psi": 0.0186,
+      "train_mean": 0.3868,
+      "live_mean": 0.4611,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "full_bath",
+      "type": "numeric",
+      "psi": 0.0104,
+      "train_mean": 1.5861,
+      "live_mean": 1.6284,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "bldg_type",
+      "type": "categorical",
+      "psi": 0.0102,
+      "train_mean": NaN,
+      "live_mean": NaN,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "bedroom_abvgr",
+      "type": "numeric",
+      "psi": 0.0075,
+      "train_mean": 2.8455,
+      "live_mean": 2.856,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "fireplaces",
+      "type": "numeric",
+      "psi": 0.0034,
+      "train_mean": 0.6213,
+      "live_mean": 0.6206,
+      "missing_rate": 0.0,
+      "status": "stable"
+    },
+    {
+      "feature": "central_air",
+      "type": "categorical",
+      "psi": 0.0011,
+      "train_mean": NaN,
+      "live_mean": NaN,
+      "missing_rate": 0.0,
+      "status": "stable"
+    }
+  ],
+  "per_batch_psi": {
+    "2010_sales": {
+      "neighborhood": 0.15,
+      "house_style": 0.06,
+      "year_remod_add": 0.039,
+      "garage_cars": 0.035,
+      "year_built": 0.033,
+      "kitchen_qual": 0.032,
+      "totrms_abvgrd": 0.022,
+      "gr_liv_area": 0.022,
+      "overall_qual": 0.018,
+      "fireplaces": 0.018,
+      "bldg_type": 0.015,
+      "lot_area": 0.015,
+      "total_bsmt_sf": 0.015,
+      "full_bath": 0.008,
+      "bedroom_abvgr": 0.003,
+      "central_air": 0.001,
+      "half_bath": 0.001
+    },
+    "new_development": {
+      "year_remod_add": 8.367,
+      "year_built": 7.882,
+      "gr_liv_area": 1.397,
+      "overall_qual": 1.108,
+      "neighborhood": 1.062,
+      "garage_cars": 0.176,
+      "kitchen_qual": 0.156,
+      "full_bath": 0.152,
+      "house_style": 0.148,
+      "bldg_type": 0.134,
+      "totrms_abvgrd": 0.133,
+      "total_bsmt_sf": 0.127,
+      "lot_area": 0.108,
+      "half_bath": 0.097,
+      "bedroom_abvgr": 0.023,
+      "central_air": 0.023,
+      "fireplaces": 0.003
+    }
+  }
+}

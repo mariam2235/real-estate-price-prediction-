@@ -1,0 +1,9 @@
+{
+  "challenger_version": "v2",
+  "champion_version": "v1",
+  "window_size": 157,
+  "champion_window_mae": 14131,
+  "challenger_window_mae": 14192,
+  "mae_gain_pct": -0.43,
+  "decision": "kept as candidate: gain -0.4% < 2.0% required"
+}

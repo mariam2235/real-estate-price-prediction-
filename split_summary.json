@@ -1,0 +1,19 @@
+{
+  "raw_rows": 2930,
+  "removed_non_residential_zoning": 29,
+  "removed_non_market_sales": 259,
+  "removed_living_area_over_4000": 4,
+  "rows_in_scope": 2638,
+  "train_rows": 2324,
+  "test_rows": 314,
+  "train_years": [
+    2006,
+    2007,
+    2008,
+    2009
+  ],
+  "test_years": [
+    2010
+  ],
+  "duplicate_pids": 0
+}

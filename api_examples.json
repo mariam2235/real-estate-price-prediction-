@@ -1,0 +1,36 @@
+{
+  "valid_request_response": {
+    "prediction_id": "a1342931...",
+    "estimated_price": 185900.0,
+    "price_range_low": 157900.0,
+    "price_range_high": 218900.0,
+    "range_coverage": 0.9,
+    "currency": "USD",
+    "area_unit": "sq ft",
+    "model_version": "v1",
+    "warnings": [],
+    "disclaimer": "Estimate from 2006-2010 sales in Ames, Iowa (nominal USD). It is not a formal valuation or a current transaction price."
+  },
+  "invalid_request_response": {
+    "detail": [
+      {
+        "type": "less_than_equal",
+        "loc": [
+          "body",
+          "overall_qual"
+        ],
+        "msg": "Input should be less than or equal to 10",
+        "input": 11
+      },
+      {
+        "type": "literal_error",
+        "loc": [
+          "body",
+          "neighborhood"
+        ],
+        "msg": "Input should be 'Blmngtn', 'Blueste', ... or 'Veenker'",
+        "input": "Cairo"
+      }
+    ]
+  }
+}

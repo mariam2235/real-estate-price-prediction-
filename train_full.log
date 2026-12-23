@@ -1,0 +1,48 @@
+2026/12/17 17:16:55 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/17 17:16:55 INFO mlflow.store.db.utils: Updating database tables
+2026/12/17 17:16:55 INFO mlflow.tracking.fluent: Experiment with name 'ames-price-prediction' does not exist. Creating a new experiment.
+baseline_mean__deploy                    CV MAE $   58,709  RMSE $   78,963  R2 -0.000  (0s)
+baseline_median__deploy                  CV MAE $   56,494  RMSE $   81,329  R2 -0.061  (0s)
+linear_regression__deploy                CV MAE $   14,883  RMSE $   21,389  R2 0.927  (0s)
+ridge__deploy                            CV MAE $   14,856  RMSE $   21,317  R2 0.927  (3s)
+lasso__deploy                            CV MAE $   14,868  RMSE $   21,318  R2 0.927  (22s)
+random_forest__deploy                    CV MAE $   15,380  RMSE $   23,353  R2 0.913  (45s)
+hist_gradient_boosting__deploy           CV MAE $   14,735  RMSE $   21,959  R2 0.923  (100s)
+xgboost__deploy                          CV MAE $   14,365  RMSE $   21,760  R2 0.924  (31s)
+linear_regression__full                  CV MAE $   12,095  RMSE $   18,177  R2 0.947  (1s)
+ridge__full                              CV MAE $   11,858  RMSE $   17,907  R2 0.949  (10s)
+lasso__full                              CV MAE $   11,905  RMSE $   17,980  R2 0.948  (110s)
+random_forest__full                      CV MAE $   14,049  RMSE $   21,877  R2 0.923  (108s)
+hist_gradient_boosting__full             CV MAE $   12,172  RMSE $   18,868  R2 0.943  (266s)
+xgboost__full                            CV MAE $   11,735  RMSE $   18,344  R2 0.946  (72s)
+2026/12/17 17:29:45 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+Successfully registered model 'ames-price-model'.
+Created version '1' of model 'ames-price-model'.
+{
+  "version": "v1",
+  "model": "xgboost",
+  "cv_mae": 14365.342931435564,
+  "test": {
+    "mae": 14168.76684414809,
+    "rmse": 21206.658292520395,
+    "median_ae": 10389.3125,
+    "mape_pct": 8.085260834400819,
+    "within_10pct": 73.88535031847134,
+    "r2": 0.9179651521438396,
+    "bias": -1525.0778015525477,
+    "n": 314,
+    "interval_coverage_pct": 86.30573248407643
+  },
+  "baseline_test_mae": 52203.75477707006,
+  "full_feature_reference": {
+    "model": "xgboost",
+    "mae": 12161.151808817674,
+    "rmse": 18250.544646781917,
+    "median_ae": 8612.21875,
+    "mape_pct": 7.073717718140592,
+    "within_10pct": 80.2547770700637,
+    "r2": 0.9392417076928402,
+    "bias": -1489.7212256170383,
+    "n": 314
+  }
+}

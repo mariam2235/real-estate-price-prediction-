@@ -1,0 +1,111 @@
+{
+  "overall": {
+    "mae": 14168.76684414809,
+    "rmse": 21206.658292520395,
+    "median_ae": 10389.3125,
+    "mape_pct": 8.085260834400819,
+    "within_10pct": 73.88535031847134,
+    "r2": 0.9179651521438396,
+    "bias": -1525.0778015525477,
+    "n": 314,
+    "interval_coverage_pct": 86.30573248407643
+  },
+  "by_price_range": [
+    {
+      "price_range": "Q1",
+      "price_range_usd": "$55k-$126k",
+      "n": 64,
+      "mae": 10840.312744140625,
+      "mape_pct": 10.996717691419967,
+      "bias": 4031.748779296875
+    },
+    {
+      "price_range": "Q2",
+      "price_range_usd": "$127k-$148k",
+      "n": 64,
+      "mae": 8252.146606445312,
+      "mape_pct": 6.071304160716022,
+      "bias": -30.3602294921875
+    },
+    {
+      "price_range": "Q3",
+      "price_range_usd": "$149k-$178k",
+      "n": 60,
+      "mae": 11194.6828125,
+      "mape_pct": 6.889019563060149,
+      "bias": -2812.26875
+    },
+    {
+      "price_range": "Q4",
+      "price_range_usd": "$179k-$221k",
+      "n": 63,
+      "mae": 16416.507936507936,
+      "mape_pct": 8.344893325469776,
+      "bias": 893.4930555555555
+    },
+    {
+      "price_range": "Q5",
+      "price_range_usd": "$222k-$612k",
+      "n": 63,
+      "mae": 24145.30828373016,
+      "mape_pct": 8.053159526618236,
+      "bias": -9881.225942460318
+    }
+  ],
+  "by_type": [
+    {
+      "bldg_type": "1Fam",
+      "n": 249,
+      "mae": 15170.285736696787,
+      "mape_pct": 8.302536211496632,
+      "bias": -2269.929185491968
+    },
+    {
+      "bldg_type": "2fmCon",
+      "n": 7,
+      "mae": 12036.964285714286,
+      "mape_pct": 13.704558238987227,
+      "bias": 5944.392857142857
+    },
+    {
+      "bldg_type": "Duplex",
+      "n": 14,
+      "mae": 12040.84654017857,
+      "mape_pct": 7.908430585370904,
+      "bias": -3315.2550223214284
+    },
+    {
+      "bldg_type": "Twnhs",
+      "n": 13,
+      "mae": 5292.153846153846,
+      "mape_pct": 3.8078506379079204,
+      "bias": -228.54567307692307
+    },
+    {
+      "bldg_type": "TwnhsE",
+      "n": 31,
+      "mae": 11289.13029233871,
+      "mape_pct": 6.944786812202887,
+      "bias": 3035.866179435484
+    }
+  ],
+  "importance": {
+    "gr_liv_area": 14356.0,
+    "overall_qual": 8696.0,
+    "total_bsmt_sf": 6008.0,
+    "lot_area": 3366.0,
+    "year_built": 2762.0,
+    "year_remod_add": 1372.0,
+    "garage_cars": 1064.0,
+    "neighborhood": 1012.0,
+    "kitchen_qual": 874.0,
+    "fireplaces": 836.0,
+    "bedroom_abvgr": 489.0,
+    "central_air": 220.0,
+    "house_style": 213.0,
+    "totrms_abvgrd": 145.0,
+    "half_bath": 100.0,
+    "bldg_type": 76.0,
+    "full_bath": 18.0
+  }
+}

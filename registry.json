@@ -1,0 +1,20 @@
+{
+  "champion": "v1",
+  "previous_champion": null,
+  "versions": {
+    "v1": {
+      "created_utc": "2026-12-17T15:45:45.401414+00:00",
+      "model_name": "xgboost",
+      "test_mae": 14168.76684414809,
+      "status": "champion"
+    },
+    "v2": {
+      "created_utc": "2026-12-17T15:46:04.751600+00:00",
+      "model_name": "xgboost",
+      "test_mae": null,
+      "status": "candidate",
+      "eval_window_mae": 14191.88793789809,
+      "parent": "v1"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+artifact_path: /home/claude/real-estate-price-prediction/mlruns/1/models/m-1a540d701ebf4bf6aa42b401059a0dd6/artifacts
+flavors:
+  python_function:
+    code: code
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: code
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.2
+model_id: m-1a540d701ebf4bf6aa42b401059a0dd6
+model_size_bytes: 1765912
+model_uuid: m-1a540d701ebf4bf6aa42b401059a0dd6
+prompts: null
+run_id: 60fc4655d29149fcaf107de9e313e421
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "gr_liv_area", "required": true}, {"type": "double",
+    "name": "total_bsmt_sf", "required": true}, {"type": "long", "name": "lot_area",
+    "required": true}, {"type": "long", "name": "overall_qual", "required": true},
+    {"type": "long", "name": "year_built", "required": true}, {"type": "long", "name":
+    "year_remod_add", "required": true}, {"type": "long", "name": "bedroom_abvgr",
+    "required": true}, {"type": "long", "name": "totrms_abvgrd", "required": true},
+    {"type": "long", "name": "full_bath", "required": true}, {"type": "long", "name":
+    "half_bath", "required": true}, {"type": "double", "name": "garage_cars", "required":
+    true}, {"type": "long", "name": "fireplaces", "required": true}, {"type": "string",
+    "name": "neighborhood", "required": true}, {"type": "string", "name": "bldg_type",
+    "required": true}, {"type": "string", "name": "house_style", "required": true},
+    {"type": "string", "name": "kitchen_qual", "required": true}, {"type": "string",
+    "name": "central_air", "required": true}]'
+  outputs: '[{"type": "float", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-17 15:45:45.469361'
